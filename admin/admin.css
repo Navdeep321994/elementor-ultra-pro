@@ -1,0 +1,185 @@
+/* ============================================================
+   Elementor Ultra Pro – Admin Styles  v3.0.0
+   ============================================================ */
+.cep-admin-wrap { max-width:1100px;margin:20px 20px 40px 0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+
+/* Header */
+.cep-admin-header { display:flex;align-items:center;justify-content:space-between;background:linear-gradient(135deg,#1a1a2e 0%,#3d3580 100%);border-radius:12px 12px 0 0;padding:20px 28px;color:#fff; }
+.cep-logo { display:flex;align-items:center;gap:10px;font-size:1.2em;font-weight:700; }
+.cep-logo .dashicons { font-size:1.6em;width:auto;height:auto;color:#c7c5ff; }
+.cep-version { font-size:.75em;font-weight:400;background:rgba(255,255,255,.15);padding:3px 8px;border-radius:12px; }
+
+/* License badge */
+.cep-license-badge { font-size:.8em;font-weight:700;padding:5px 14px;border-radius:20px;letter-spacing:.4px;text-transform:uppercase; }
+.cep-badge-valid   { background:#22c55e;color:#fff; }
+.cep-badge-invalid { background:#ef4444;color:#fff; }
+.cep-badge-inactive{ background:rgba(255,255,255,.2);color:rgba(255,255,255,.85); }
+
+/* Nav tabs */
+.cep-admin-nav { display:flex;flex-wrap:wrap;background:#fff;border-bottom:2px solid #e8e8e8;padding:0 20px;gap:2px;box-shadow:0 2px 8px rgba(0,0,0,.05); }
+.cep-nav-tab { display:inline-block;padding:13px 16px;color:#555;font-size:.88em;font-weight:600;text-decoration:none;border-bottom:3px solid transparent;transition:color .2s,border-color .2s;margin-bottom:-2px; }
+.cep-nav-tab:hover { color:#6c63ff;text-decoration:none; }
+.cep-nav-tab.active { color:#6c63ff;border-bottom-color:#6c63ff; }
+
+/* Content area */
+.cep-admin-wrap > *:not(.cep-admin-header):not(.cep-admin-nav) { background:#fff;padding:28px;border-radius:0 0 12px 12px;box-shadow:0 4px 20px rgba(0,0,0,.06); }
+
+/* Dashboard grid */
+.cep-dashboard-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:16px;margin-bottom:32px; }
+.cep-card { background:#f9f9ff;border:1px solid #ededff;border-radius:10px;padding:20px;text-align:center;transition:box-shadow .2s; }
+.cep-card:hover { box-shadow:0 6px 20px rgba(108,99,255,.12); }
+.cep-card-icon { font-size:1.8em;color:#6c63ff;display:block;margin-bottom:8px;width:auto;height:auto; }
+.cep-card h3 { margin:0 0 4px;font-size:1.5em;color:#1a1a2e; }
+.cep-card p { margin:0;color:#777;font-size:.85em; }
+
+/* Widget list */
+.cep-widget-list h2 { margin-top:0;font-size:1.1em;border-bottom:2px solid #f0f0f0;padding-bottom:10px;margin-bottom:16px; }
+
+/* Widget toggles */
+.cep-widgets-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-bottom:20px; }
+.cep-widget-toggle { background:#f9f9ff;border:1.5px solid #e4e4ff;border-radius:10px;padding:14px 16px;display:flex;align-items:center;justify-content:space-between;transition:border-color .2s,background .2s; }
+.cep-widget-toggle.enabled { background:#f0fdf4;border-color:#bbf7d0; }
+.cep-widget-toggle.disabled { background:#fef2f2;border-color:#fecaca;opacity:.7; }
+.cep-widget-toggle label { display:flex;flex-direction:column;gap:3px;cursor:pointer; }
+.cep-widget-name { font-weight:700;font-size:.9em;color:#1a1a2e; }
+.cep-widget-slug { font-size:.76em;color:#999;font-family:monospace; }
+.cep-widget-toggle input[type="checkbox"] { display:none; }
+.cep-status-dot { width:11px;height:11px;border-radius:50%;flex-shrink:0; }
+.cep-status-dot.on { background:#22c55e; }
+.cep-status-dot.off{ background:#ef4444; }
+.cep-hint { font-size:.85em;color:#888;margin-bottom:16px; }
+
+/* Settings */
+.cep-settings-form .form-table th { font-weight:600;color:#444;padding-left:0; }
+.cep-settings-form textarea { border-radius:8px;border:1.5px solid #e0e0e0;padding:10px 12px;transition:border-color .2s; }
+.cep-settings-form textarea:focus { border-color:#6c63ff;outline:none;box-shadow:0 0 0 3px rgba(108,99,255,.1); }
+
+/* Brand / color picker */
+.cep-color-preview { vertical-align:middle; }
+
+/* License */
+.cep-license-box { max-width:600px; }
+.cep-license-status { display:flex;align-items:center;gap:10px;padding:16px 20px;border-radius:10px;margin-bottom:28px;font-size:1em; }
+.cep-status-valid   { background:#f0fdf4;border:1.5px solid #bbf7d0;color:#166534; }
+.cep-status-invalid { background:#fef2f2;border:1.5px solid #fecaca;color:#991b1b; }
+.cep-status-inactive{ background:#fefce8;border:1.5px solid #fde68a;color:#854d0e; }
+.cep-license-status .dashicons { font-size:1.4em;width:auto;height:auto; }
+.cep-license-box .form-table input[type="text"] { border:1.5px solid #e0e0e0;border-radius:8px;padding:10px 14px;transition:border-color .2s; }
+.cep-license-box .form-table input:focus { border-color:#6c63ff;outline:none;box-shadow:0 0 0 3px rgba(108,99,255,.1); }
+
+/* Tools */
+.cep-tools-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;margin-bottom:28px; }
+.cep-tool-card { background:#f9f9ff;border:1.5px solid #e4e4ff;border-radius:12px;padding:22px 18px; }
+.cep-tool-card .dashicons { font-size:1.7em;width:auto;height:auto;color:#6c63ff;margin-bottom:8px;display:block; }
+.cep-tool-card h3 { margin:0 0 6px;font-size:.95em;color:#1a1a2e; }
+.cep-tool-card p { font-size:.85em;color:#666;margin:0 0 14px;line-height:1.5; }
+.cep-btn-danger { background:#ef4444!important;color:#fff!important;border-color:#ef4444!important; }
+.cep-btn-danger:hover { background:#dc2626!important;border-color:#dc2626!important; }
+.cep-tools-form h2 { margin-top:0;font-size:1.1em;border-bottom:2px solid #f0f0f0;padding-bottom:10px;margin-bottom:14px; }
+
+/* WP button override */
+.cep-admin-wrap .button-primary { background:#6c63ff!important;border-color:#5a52d5!important;box-shadow:none!important;text-shadow:none!important; }
+.cep-admin-wrap .button-primary:hover { background:#5a52d5!important;border-color:#4a43b5!important; }
+
+/* Font browser dropdown */
+#cep-font-dropdown { position:fixed;z-index:99999;background:#fff;border:1.5px solid #e0e0e0;border-radius:10px;padding:14px;width:320px;box-shadow:0 8px 30px rgba(0,0,0,.15); }
+#cep-font-dropdown input { width:100%;margin-bottom:10px;padding:8px 10px;border:1.5px solid #e0e0e0;border-radius:6px; }
+#cep-font-results { max-height:220px;overflow-y:auto; }
+.cep-font-item:hover { background:#f0f0ff; }
+
+/* ── Analytics page ──────────────────────────────────────── */
+.cep-admin-wrap table.widefat th { font-weight: 700; }
+.cep-admin-wrap table.widefat td { vertical-align: middle; }
+
+/* ── Import/Export tool cards ────────────────────────────── */
+.cep-tool-card input[type="file"] {
+    font-size: .85em;
+    padding: 4px 0;
+}
+
+/* ── Notification badges in nav ──────────────────────────── */
+.cep-nav-tab .cep-nav-badge {
+    display: inline-block;
+    background: #ef4444;
+    color: #fff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 10px;
+    margin-left: 4px;
+    vertical-align: middle;
+}
+
+/* ── Dark mode colour swatches in brand page ─────────────── */
+.cep-brand-section-title {
+    font-size: .95em;
+    font-weight: 700;
+    color: #555;
+    padding: 12px 0 6px;
+    border-top: 1px solid #f0f0f0;
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+}
+
+/* ── Quick action buttons on dashboard ───────────────────── */
+.cep-quick-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.cep-quick-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 16px;
+    background: #f9f9ff;
+    border: 1.5px solid #e4e4ff;
+    border-radius: 8px;
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: .88em;
+    transition: background .2s, border-color .2s;
+}
+
+.cep-quick-action:hover {
+    background: #efefff;
+    border-color: #6c63ff;
+    color: #6c63ff;
+    text-decoration: none;
+}
+
+.cep-quick-action .dashicons {
+    font-size: 1.1em;
+    width: auto;
+    height: auto;
+}
+
+/* ── Audit Log ───────────────────────────────────────────── */
+.cep-admin-wrap table.wp-list-table code {
+    font-size: .82em;
+    background: #f5f5ff;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+/* ── Security notice badge ───────────────────────────────── */
+.cep-security-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: .82em;
+    font-weight: 700;
+    letter-spacing: .3px;
+}
+.cep-security-badge--ok      { background: #f0fdf4; color: #166534; border: 1px solid #bbf7d0; }
+.cep-security-badge--warning { background: #fefce8; color: #854d0e; border: 1px solid #fde68a; }
+
+/* ── Widget Presets CPT ──────────────────────────────────── */
+#cep_preset_settings { border-radius: 6px; border: 1.5px solid #e0e0e0; }
+#cep_preset_settings:focus { border-color: #6c63ff; outline: none; box-shadow: 0 0 0 3px rgba(108,99,255,.1); }
